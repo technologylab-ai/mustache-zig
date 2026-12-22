@@ -1,4 +1,4 @@
-# Mustache for Zig 0.17.0
+# Mustache for Zig 0.17.1
 
 A pure Zig, MIT-licensed Mustache library with cached templates and standard
 `std.Io.Writer` output. This fork adds **bounded cached rendering** for
@@ -12,7 +12,7 @@ and source attribution remain intact.
 
 ## Parse once, render into your writer
 
-Import the `mustache` module from this package. Use **exact Zig 0.17.0**.
+Import the `mustache` module from this package. Use **exact Zig 0.17.1**.
 
 ```zig
 const std = @import("std");
@@ -93,4 +93,4 @@ separately; optional Mustache specification modules are explicitly excluded.
 Fixture revisions, hashes, counts and MIT licenses are in [tests/spec](tests/spec/README.md).
 
 CI verifies Debug and ReleaseSafe natively on Linux, macOS and Windows using
-checksum-verified Zig 0.17.0. Cross-compilation is compilation evidence only.
+checksum-verified Zig 0.17.1. Cross-compilation is compilation evidence only.

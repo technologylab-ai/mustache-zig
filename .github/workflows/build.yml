@@ -30,7 +30,7 @@ jobs:
         run: |
           import hashlib, json, os, pathlib, platform, tarfile, urllib.request, zipfile
           version = pathlib.Path('.zig-version').read_text().strip()
-          assert version == '0.17.0'
+          assert version == '0.17.1'
           architecture = {'AMD64': 'x86_64', 'x86_64': 'x86_64', 'arm64': 'aarch64', 'aarch64': 'aarch64'}[platform.machine()]
           system = {'Windows': 'windows', 'Linux': 'linux', 'Darwin': 'macos'}[platform.system()]
           metadata = json.loads(pathlib.Path('.github/zig-release.json').read_text())
